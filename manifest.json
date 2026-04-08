@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Nav Shortcuts",
+  "version": "1.0",
+  "description": "Custom keyboard shortcuts for switching tabs. Customize via chrome://extensions/shortcuts.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "prev-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+Up"
+      },
+      "description": "Jump to the previous open tab"
+    },
+    "next-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+Down"
+      },
+      "description": "Jump to the next open tab"
+    },
+    "first-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+1"
+      },
+      "description": "Jump to the first open tab"
+    },
+    "last-tab": {
+      "suggested_key": {
+        "default": "Alt+Shift+0"
+      },
+      "description": "Jump to the last open tab"
+    }
+  }
+}
